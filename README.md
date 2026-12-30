@@ -1,6 +1,6 @@
 # Income Classification Using LightGBM
 
-> **Data Science Masterclass — Project 12**
+> **Data Science Masterclass — Project 11**
 
 Binary classification predicting whether an adult earns `>50K` or `<=50K` using **LightGBM (`LGBMClassifier`)** with native `category`-dtype feature splits, `RandomizedSearchCV` tuning, early stopping on validation binary logloss, and split/gain feature importance analysis.
 
